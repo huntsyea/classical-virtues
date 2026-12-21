@@ -6,7 +6,8 @@ Each file is a complete, restorable JSON snapshot; `latest.json` mirrors the new
 
 | Snapshot | Stories | Virtues |
 | --- | --- | --- |
-| **latest.json** (→ basehub-backup-2026-12-15.json) | 8 | 7 |
+| **latest.json** (→ basehub-backup-2026-12-21.json) | 8 | 7 |
+| basehub-backup-2026-12-21.json | | |
 | basehub-backup-2026-12-15.json | | |
 | basehub-backup-2026-12-07.json | | |
 | basehub-backup-2026-11-30.json | | |
@@ -30,4 +31,4 @@ Each file is a complete, restorable JSON snapshot; `latest.json` mirrors the new
 | basehub-backup-2026-07-13.json | | |
 | basehub-backup-2026-07-12.json | | |
 
-_Last updated: 2026-12-15T00:50:17.858Z_
+_Last updated: 2026-12-21T14:29:53.419Z_
